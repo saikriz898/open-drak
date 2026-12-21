@@ -1,0 +1,66 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  workflow_call:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  repository-integrity:
+    name: Repository Integrity
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Verify required foundation files
+        run: |
+          required_files=(
+            "README.md"
+            "LICENSE"
+            "CONTRIBUTING.md"
+            "CODE_OF_CONDUCT.md"
+            "SECURITY.md"
+            ".gitignore"
+            ".editorconfig"
+            ".gitattributes"
+            ".github/PULL_REQUEST_TEMPLATE.md"
+            ".github/ISSUE_TEMPLATE/bug_report.yml"
+            ".github/ISSUE_TEMPLATE/feature_request.yml"
+            ".github/ISSUE_TEMPLATE/documentation.yml"
+            "assets/branding/logo/OpenDark_Logo_Dark.png"
+            "assets/branding/logo/OpenDark_Logo_Light.png"
+          )
+          for file in "${required_files[@]}"; do
+            if [ ! -f "$file" ]; then
+              echo "Missing required file: $file"
+              exit 1
+            fi
+          done
+          if [ -z "$(ls -A assets/branding/icons 2>/dev/null)" ]; then
+            echo "Branding icons directory is empty"
+            exit 1
+          fi
+
+      - name: Check git whitespace errors
+        run: |
+          empty_tree=$(git hash-object -t tree /dev/null)
+          git diff-tree --check "$empty_tree" HEAD
+
+      - name: Validate YAML syntax
+        run: |
+          python3 -m pip install --quiet pyyaml
+          python3 -c '
+          import glob, sys, yaml
+          files = glob.glob(".github/**/*.yml", recursive=True) + glob.glob(".github/**/*.yaml", recursive=True)
+          for f in sorted(files):
+              with open(f, "r", encoding="utf-8") as fh:
+                  yaml.safe_load(fh)
+              print(f"Valid YAML: {f}")
+          '

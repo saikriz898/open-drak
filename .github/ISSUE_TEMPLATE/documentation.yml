@@ -1,0 +1,30 @@
+name: Documentation
+description: Report missing, unclear, or outdated documentation.
+title: "[Docs]: "
+labels: ["documentation", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Help us keep OPEN-DARK documentation clear, accurate, and accessible.
+  - type: input
+    id: location
+    attributes:
+      label: Documentation Location
+      description: File path or section (e.g., README.md, CONTRIBUTING.md).
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What Needs Improvement?
+      description: Describe what is missing, unclear, or inaccurate.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested Update
+      description: Optional suggestion for how the documentation should read.
+    validations:
+      required: false
