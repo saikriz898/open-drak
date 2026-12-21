@@ -1,6 +1,8 @@
 # Contributing to OPEN-DARK
 
-Thank you for your interest in contributing to **OPEN-DARK**! We welcome contributions from students, developers, researchers, educators, and open-source contributors.
+> **Notice:** External code contributions and pull requests are currently **closed** for security reasons. OPEN-DARK is currently available for **use**, **bug reports**, and **private security disclosures** only.
+
+Thank you for your interest in **OPEN-DARK**. Please review the policies below before opening an issue.
 
 ## Contribution Types
 

@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-111111?style=flat-square&labelColor=D4AF37" alt=""></a>
-  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/Contributions-Welcome-111111?style=flat-square&labelColor=D4AF37" alt=""></a>
+  <a href="#contributing"><img src="https://img.shields.io/badge/Contributions-Closed_(Security)-111111?style=flat-square&labelColor=222222" alt=""></a>
 </p>
 
 <p align="center">
@@ -36,7 +36,7 @@
 
 OPEN-DARK is designed for anyone looking for clearer workflows, practical automation, and open knowledge sharing:
 
-- **Students &amp; Educators** — Structured workflows, accessible tooling, and organized learning practices.
+- **Students (Engineering, BBA &amp; Beyond) &amp; Educators** — Structured workflows, accessible tooling, and organized learning practices.
 - **Developers, Engineers &amp; Technical Professionals** — Clean engineering standards, automation utilities, and modular integrations.
 - **Researchers** — Reproducible documentation practices and structured knowledge management.
 - **Freelancers, Startups &amp; Business Owners** — Dependable, repeatable foundations that reduce manual overhead.
@@ -44,7 +44,7 @@ OPEN-DARK is designed for anyone looking for clearer workflows, practical automa
 
 ## Domains &amp; Principles
 
-OPEN-DARK spans **software engineering**, **research &amp; knowledge management**, **workflow automation**, **education**, and **startup/business operations**, guided by eight core principles:
+OPEN-DARK spans **software engineering**, **business administration (BBA) &amp; operations**, **research &amp; knowledge management**, **workflow automation**, and **education**, guided by eight core principles:
 
 - **Accessibility** — Usable across experience levels and disciplines.
 - **Engineering Excellence** — Clean, maintainable, and dependable standards.
@@ -100,14 +100,10 @@ OPEN-DARK/
 
 ## Contributing
 
-Contributions, bug reports, and documentation improvements are welcome.
+> **Notice:** External code contributions and pull requests are currently **closed** for security reasons. OPEN-DARK is provided for **use**, **bug reporting**, and **private security disclosures** only.
 
-```text
-Fork  ──▶  Branch  ──▶  Develop  ──▶  Test  ──▶  Pull Request  ──▶  Review
-```
-
-- Read [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) before getting started.
-- Report bugs or suggest improvements using the [Issue Templates](.github/ISSUE_TEMPLATE).
+- Read [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) for repository policies.
+- Report bugs or documentation issues using the [Issue Templates](.github/ISSUE_TEMPLATE).
 - **Security:** Never open public issues for vulnerabilities. Follow [SECURITY.md](SECURITY.md).
 
 ## License
